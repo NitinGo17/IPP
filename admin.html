@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExpoIndia Admin Dashboard</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <!-- PHOSPHOR ICONS -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND BLOBS -->
+
+    <div class="blob blob-saffron"></div>
+    <div class="blob blob-green"></div>
+    <div class="blob blob-navy"></div>
+
+    <!-- ADMIN LAYOUT -->
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-top">
+
+                <div class="admin-logo">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <div>
+                        <h2>ExpoIndia</h2>
+                        <span>Admin Panel</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+                <a href="#" class="active">
+
+                    <i class="ph-fill ph-squares-four"></i>
+
+                    Dashboard
+
+                </a>
+
+                <a href="#">
+
+                    <i class="ph-fill ph-calendar"></i>
+
+                    Events
+
+                </a>
+
+                <a href="#">
+
+                    <i class="ph-fill ph-clock-counter-clockwise"></i>
+
+                    Pending Requests
+
+                </a>
+
+                <a href="#">
+
+                    <i class="ph-fill ph-stack"></i>
+
+                    Core Sectors
+
+                </a>
+
+                <a href="#">
+
+                    <i class="ph-fill ph-chart-line-up"></i>
+
+                    Analytics
+
+                </a>
+
+                <a href="#">
+
+                    <i class="ph-fill ph-users"></i>
+
+                    Users
+
+                </a>
+
+                <a href="#">
+
+                    <i class="ph-fill ph-gear-six"></i>
+
+                    Settings
+
+                </a>
+
+            </nav>
+
+            <!-- SIDEBAR FOOTER -->
+
+            <div class="sidebar-footer">
+
+                <button class="logout-btn">
+
+                    <i class="ph-fill ph-sign-out"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="dashboard-content">
+
+            <!-- TOP BAR -->
+
+            <div class="topbar">
+
+                <div>
+
+                    <h1>Dashboard Overview</h1>
+
+                    <p>
+                        Manage India's enterprise event ecosystem in one place.
+                    </p>
+
+                </div>
+
+                <div class="topbar-actions">
+
+                    <button class="top-btn">
+
+                        <i class="ph-fill ph-bell"></i>
+
+                    </button>
+
+                    <button class="top-btn">
+
+                        <i class="ph-fill ph-magnifying-glass"></i>
+
+                    </button>
+
+                    <button class="admin-profile">
+
+                        <img src="https://i.pravatar.cc/100">
+
+                        <div>
+                            <h4>Admin</h4>
+                            <span>Super Admin</span>
+                        </div>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- DASHBOARD STATS -->
+
+            <section class="dashboard-cards">
+
+                <div class="dash-card">
+
+                    <div class="card-icon saffron">
+
+                        <i class="ph-fill ph-calendar"></i>
+
+                    </div>
+
+                    <div class="card-info">
+
+                        <h2>152</h2>
+
+                        <p>Total Events</p>
+
+                    </div>
+
+                </div>
+
+                <div class="dash-card">
+
+                    <div class="card-icon green">
+
+                        <i class="ph-fill ph-clock-counter-clockwise"></i>
+
+                    </div>
+
+                    <div class="card-info">
+
+                        <h2>24</h2>
+
+                        <p>Pending Requests</p>
+
+                    </div>
+
+                </div>
+
+                <div class="dash-card">
+
+                    <div class="card-icon navy">
+
+                        <i class="ph-fill ph-stack"></i>
+
+                    </div>
+
+                    <div class="card-info">
+
+                        <h2>18</h2>
+
+                        <p>Core Sectors</p>
+
+                    </div>
+
+                </div>
+
+                <div class="dash-card">
+
+                    <div class="card-icon purple">
+
+                        <i class="ph-fill ph-users"></i>
+
+                    </div>
+
+                    <div class="card-info">
+
+                        <h2>1.2M</h2>
+
+                        <p>Monthly Visitors</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- EVENT MANAGEMENT -->
+
+            <section class="panel-section">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h2>Manage Events</h2>
+
+                        <p>
+                            Edit, publish and monitor live exhibitions.
+                        </p>
+
+                    </div>
+
+                    <button class="add-btn">
+
+                        <i class="ph-fill ph-plus"></i>
+
+                        Add Event
+
+                    </button>
+
+                </div>
+
+                <!-- TABLE -->
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Event</th>
+                                <th>Sector</th>
+                                <th>Location</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="adminEventTable">
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="event-cell">
+
+                                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop">
+
+                                        <div>
+
+                                            <h4>AI Infrastructure Summit</h4>
+
+                                            <span>15,000+ Visitors</span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>Technology</td>
+
+                                <td>Delhi NCR</td>
+
+                                <td>12 June 2026</td>
+
+                                <td>
+
+                                    <span class="status live">
+                                        Live
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-actions">
+
+                                        <button class="edit-btn">
+
+                                            <i class="ph-fill ph-pencil-simple"></i>
+
+                                        </button>
+
+                                        <button class="delete-btn">
+
+                                            <i class="ph-fill ph-trash"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="event-cell">
+
+                                        <img src="https://images.unsplash.com/photo-1580281657527-47f249e8f4df?q=80&w=1200&auto=format&fit=crop">
+
+                                        <div>
+
+                                            <h4>Healthcare Innovation Expo</h4>
+
+                                            <span>12,000+ Visitors</span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>Medical</td>
+
+                                <td>Mumbai</td>
+
+                                <td>02 July 2026</td>
+
+                                <td>
+
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-actions">
+
+                                        <button class="edit-btn">
+
+                                            <i class="ph-fill ph-pencil-simple"></i>
+
+                                        </button>
+
+                                        <button class="delete-btn">
+
+                                            <i class="ph-fill ph-trash"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <!-- PENDING REQUESTS -->
+
+            <section class="panel-section">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h2>Pending Event Requests</h2>
+
+                        <p>
+                            User-submitted events waiting for approval.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="request-grid">
+
+                    <!-- REQUEST CARD -->
+
+                    <div class="request-card">
+
+                        <div class="request-top">
+
+                            <div class="request-badge">
+                                Exhibition
+                            </div>
+
+                            <span>
+                                Submitted 2h ago
+                            </span>
+
+                        </div>
+
+                        <h3>India Packaging Expo 2026</h3>
+
+                        <p>
+                            Large-scale industrial packaging and logistics event
+                            focused on smart warehouse infrastructure.
+                        </p>
+
+                        <div class="request-meta">
+
+                            <div>
+                                <i class="ph-fill ph-map-pin"></i>
+                                Bengaluru
+                            </div>
+
+                            <div>
+                                <i class="ph-fill ph-calendar"></i>
+                                August 2026
+                            </div>
+
+                        </div>
+
+                        <div class="request-actions">
+
+                            <button class="approve-btn">
+
+                                <i class="ph-fill ph-check"></i>
+
+                                Approve
+
+                            </button>
+
+                            <button class="reject-btn">
+
+                                <i class="ph-fill ph-x"></i>
+
+                                Reject
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- REQUEST CARD -->
+
+                    <div class="request-card">
+
+                        <div class="request-top">
+
+                            <div class="request-badge">
+                                Trade Fair
+                            </div>
+
+                            <span>
+                                Submitted 5h ago
+                            </span>
+
+                        </div>
+
+                        <h3>Future Textile Connect</h3>
+
+                        <p>
+                            International textile machinery and smart fabrics
+                            networking summit.
+                        </p>
+
+                        <div class="request-meta">
+
+                            <div>
+                                <i class="ph-fill ph-map-pin"></i>
+                                Ahmedabad
+                            </div>
+
+                            <div>
+                                <i class="ph-fill ph-calendar"></i>
+                                September 2026
+                            </div>
+
+                        </div>
+
+                        <div class="request-actions">
+
+                            <button class="approve-btn">
+
+                                <i class="ph-fill ph-check"></i>
+
+                                Approve
+
+                            </button>
+
+                            <button class="reject-btn">
+
+                                <i class="ph-fill ph-x"></i>
+
+                                Reject
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

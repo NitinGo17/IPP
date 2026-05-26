@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventIndia | Secure Gateway Access</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body data-theme="visitor">
+
+    <div class="canvas-ambient-container">
+        <div class="glow-orb orb-saffron" id="orb-saffron"></div>
+        <div class="glow-orb orb-navy" id="orb-navy"></div>
+        <div class="glow-orb orb-green" id="orb-green"></div>
+        <div class="cyber-grid-overlay"></div>
+    </div>
+
+    <main class="auth-wrapper">
+        <section class="branding-panel">
+            <div class="branding-header">
+                <div class="brand-logo" id="brandLogoContainer">
+                    <i class="ph-fill ph-aperture logo-icon-spin"></i>
+                    <span class="logo-text">Event<span class="logo-accent">India</span></span>
+                </div>
+                <div class="pill-badge version-badge">Platform v3.0 Live</div>
+            </div>
+
+            <div class="branding-hero-text">
+                <h1 class="premium-headline">India's Next-Gen <br><span class="text-gradient-tricolor">Exhibition Engine</span></h1>
+                <p class="premium-subheadline">Access the sovereign gateway connecting high-tier enterprise organizers, premium exhibitors, and massive global audiences across the subcontinent.</p>
+            </div>
+
+            <div class="floating-cards-space">
+                <div class="glass-float-card card-pos-1" data-speed="1.2">
+                    <div class="card-icon-wrapper saffron-glow"><i class="ph-bold ph-sparkle"></i></div>
+                    <div class="card-info">
+                        <span class="card-stat" id="statVisitors">12K+</span>
+                        <span class="card-label">Active Expos Live</span>
+                    </div>
+                </div>
+
+                <div class="glass-float-card card-pos-2" data-speed="0.8">
+                    <div class="card-icon-wrapper navy-glow"><i class="ph-bold ph-users-three"></i></div>
+                    <div class="card-info">
+                        <span class="card-stat" id="statEvents">250+</span>
+                        <span class="card-label">Verified Visitors Today</span>
+                    </div>
+                </div>
+
+                <div class="glass-float-card card-pos-3" data-speed="1.5">
+                    <div class="card-icon-wrapper green-glow"><i class="ph-bold ph-shield-check"></i></div>
+                    <div class="card-info">
+                        <span class="card-stat">100%</span>
+                        <span class="card-label">Sovereign Encryption</span>
+                    </div>
+                </div>
+
+                <div class="glass-float-card card-pos-4" data-speed="0.9">
+                    <div class="card-icon-wrapper white-glow"><i class="ph-bold ph-certificate"></i></div>
+                    <div class="card-info">
+                        <span class="card-label">Empowering Industry Stalls</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="branding-footer">
+                <p class="secured-text"><i class="ph-fill ph-shield-checkered"></i> Strategic Tech Infrastructure Hub • NIC Audited System</p>
+            </div>
+        </section>
+
+        <section class="form-panel">
+            <div class="form-container-glass">
+                
+                <div class="role-selector-wrapper">
+                    <div class="role-slider-bg"></div>
+                    <button type="button" class="role-btn active" data-target-role="visitor" id="roleBtnVisitor">
+                        <i class="ph-bold ph-ticket"></i> Attendee / Visitor
+                    </button>
+                    <button type="button" class="role-btn" data-target-role="exhibitor" id="roleBtnExhibitor">
+                        <i class="ph-bold ph-storefront"></i> Corporate Exhibitor
+                    </button>
+                </div>
+
+                <div class="auth-header-block">
+                    <h2 class="auth-title" id="formMainTitle">Create Account</h2>
+                    <p class="auth-subtitle" id="formSubTitle">Join the elite rank of Indian market movers.</p>
+                </div>
+
+                <form id="authMainForm" autocomplete="off" novalidate>
+                    <div class="input-group-grid">
+                        <div class="input-wrapper">
+                            <label for="regFullName" class="custom-label">Legal Full Name / Corporate Name</label>
+                            <div class="input-inner">
+                                <i class="ph ph-user field-icon"></i>
+                                <input type="text" id="regFullName" placeholder="e.g., Vikram Aditya Nair" required>
+                                <span class="focus-glow-border"></span>
+                            </div>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="regEmail" class="custom-label">Official Email Address</label>
+                            <div class="input-inner">
+                                <i class="ph ph-envelope-simple field-icon"></i>
+                                <input type="email" id="regEmail" placeholder="name@domain.in" required>
+                                <span class="focus-glow-border"></span>
+                            </div>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="regPhone" class="custom-label">Verified Contact Number</label>
+                            <div class="input-inner">
+                                <span class="country-prefix">+91</span>
+                                <input type="tel" id="regPhone" maxlength="10" placeholder="98765 43210" required>
+                                <span class="focus-glow-border"></span>
+                            </div>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="regPassword" class="custom-label">Security Access Key (Password)</label>
+                            <div class="input-inner">
+                                <i class="ph ph-lock-simple field-icon"></i>
+                                <input type="password" id="regPassword" placeholder="••••••••••••" required>
+                                <button type="button" class="pass-toggle-action" aria-label="Toggle Password Visibility">
+                                    <i class="ph ph-eye" id="togglePassIcon"></i>
+                                </button>
+                                <span class="focus-glow-border"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="options-row">
+                        <label class="custom-checkbox-container">
+                            <input type="checkbox" id="rememberSession" checked>
+                            <span class="checkmark"></span>
+                            <span class="checkbox-text">Retain persistent terminal state</span>
+                        </label>
+                        <button type="button" class="forgot-pass-anchor" id="forgotPassTrigger">Recover Access Key</button>
+                    </div>
+
+                    <button type="submit" class="core-action-btn" id="submitActionBtn">
+                        <span class="btn-text-content">Initialize Core Registration</span>
+                        <div class="btn-glow-layer"></div>
+                    </button>
+                </form>
+
+                <div class="identity-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-text">Federated Core Interface</span>
+                    <span class="divider-line"></span>
+                </div>
+
+                <button type="button" class="google-sso-button" id="googleSSOBtn">
+                    <svg class="google-svg-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v3.92h6.69c-.29 1.5-1.14 2.77-2.4 3.63v3.02h3.88c2.27-2.09 3.57-5.17 3.57-8.5z"/>
+                        <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.02c-1.08.72-2.45 1.16-4.05 1.16-3.11 0-5.74-2.11-6.68-4.96H1.21v3.11C3.18 21.88 7.31 24 12 24z"/>
+                        <path fill="#FBBC05" d="M5.32 14.27c-.24-.72-.38-1.49-.38-2.27s.14-1.55.38-2.27V6.62H1.21C.44 8.16 0 9.88 0 11.69c0 1.81.44 3.53 1.21 5.07l4.11-3.11z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.43-3.43C17.95 1.19 15.24 0 12 0 7.31 0 3.18 2.12 1.21 5.07l4.11 3.11c.94-2.85 3.57-4.96 6.68-4.96z"/>
+                    </svg>
+                    <span>Authenticate identity via Google Cloud</span>
+                </button>
+
+                <div class="panel-alternative-footer">
+                    <p>Already provisioned into systemic nodes? <button type="button" class="inline-modal-trigger" id="loginModalSwitchBtn">Synchronize Access Terminal</button></p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay-backdrop" id="loginModalOverlay">
+        <div class="modal-window-glass" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close-corner" id="closeLoginModalBtn"><i class="ph ph-x"></i></button>
+            
+            <div class="modal-header">
+                <div class="mini-icon-badge"><i class="ph ph-keyhole"></i></div>
+                <h3 class="modal-title">Terminal Synchronization</h3>
+                <p class="modal-subtitle">Re-establish active session parameters safely.</p>
+            </div>
+
+            <form id="modalLoginForm">
+                <div class="input-wrapper">
+                    <label for="loginUniqueId" class="custom-label">System-Generated Identity Hash (ID / Email)</label>
+                    <div class="input-inner">
+                        <i class="ph ph-fingerprint field-icon"></i>
+                        <input type="text" id="loginUniqueId" placeholder="e.g., VIS1004 or email" required>
+                        <span class="focus-glow-border"></span>
+                    </div>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="loginPassword" class="custom-label">Terminal Secret Token Key</label>
+                    <div class="input-inner">
+                        <i class="ph ph-lock-key field-icon"></i>
+                        <input type="password" id="loginPassword" placeholder="••••••••••••" required>
+                        <span class="focus-glow-border"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="core-action-btn">
+                    <span class="btn-text-content">Establish Direct Sync Connection</span>
+                    <div class="btn-glow-layer"></div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay-backdrop modal-success-state" id="successIdentityModalOverlay">
+        <div class="modal-window-glass generated-id-card">
+            <div class="quantum-scanner-line"></div>
+            
+            <div class="success-icon-animation-hub">
+                <div class="outer-pulse-ring"></div>
+                <div class="inner-core-check"><i class="ph-bold ph-check"></i></div>
+            </div>
+
+            <h3 class="success-title">Identity Allocated</h3>
+            <p class="success-description">Your micro-node profile container has materialized successfully on national servers.</p>
+
+            <div class="hologram-id-badge-block">
+                <span class="badge-matrix-tag">EventIndia Sovereign Pass</span>
+                <div class="badge-role-pill" id="generatedRoleLabel">Visitor</div>
+                
+                <div class="identity-hash-view">
+                    <span class="hash-label">Allocated Security ID</span>
+                    <div class="hash-value-row">
+                        <h2 class="generated-hash-code" id="targetIdCodePlaceholder">VIS1000</h2>
+                        <button type="button" class="action-copy-hash" id="copyIdHashActionBtn" title="Copy ID Token">
+                            <i class="ph-bold ph-copy"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="danger-warning-callout">
+                <i class="ph-fill ph-warning-octagon"></i>
+                <p><strong>Critical Security Parameter:</strong> Save this unique cryptographic ID hash token. It will serve as your system entry key to bypass manual password logs.</p>
+            </div>
+
+            <button type="button" class="core-action-btn success-close-btn" id="completeAuthPipelineRedirectBtn">
+                <span>Enter Main Dashboard Infrastructure</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="toast-notification-stream" id="toastStreamHub"></div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    
+    <script src="app1.js"></script>
+</body>
+</html>
